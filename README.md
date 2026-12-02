@@ -39,8 +39,9 @@ examination.
 **Summary:** 
 
 
+Mirii (Muto) Harayama, Mio Tanaka, Yuria Bausch, Ryota Yamada, Takashi Saionji, Misaki Otsuka, Yuuki Uchida, Anna Yajima, Haruka Wada, Rikako Yanagihara, Risa Nakaya, An Tegon, Aoi Nushi, Kaduki Shirai, Karen Jyomori, Hinato Hikita, Mei Hokujyou.
 
-
+https://judaiofficialweb.wixsite.com/my-site/過去論文
 
 
 **Goal:** To determine what factors contribute the most to the financial resilience of lower-income individuals in Kenya by logistic regression analysis.
