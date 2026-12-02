@@ -1,7 +1,7 @@
 # Social_Science_Research
 
 ## Reseach Papers
-In this section I will list executive summary of eacj research papers I have worked on.
+In this section I will list executive summary of each research papers I have worked on.
 
 ### “Strengthening Primary Healthcare in Sub-Saharan Africa through Technology and Community Empowerment”(April 2022 - February 2023)
 **Presentation Slides (English):** [`Strengthening Primary Healthcare in Sub-Saharan Africa through Technology and Community Empowerment.pdf`](https://github.com/miriimuto/Social_Science_Research_English/blob/main/Strengthening%20Primary%20Healthcare%20in%20Sub-Saharan%20Africa%20through%20Technology%20and%20Community%20Empowerment.pdf)
@@ -12,14 +12,20 @@ In this section I will list executive summary of eacj research papers I have wor
 
 
 
-
 **Description:** Bachelor/undergraduate thesis at School of Political Science & Economics, Meiji University.
+
 Reviewed academic literature and public health reports including over 20 books and 30 journals on primary health care, rural health system vulnerabilities, and health innovations in sub-Saharan Africa.
+
 Proposed a multilateral primary healthcare system integrating community health workers, government agencies, and health technology startups, drawing on lessons from the COVID-19 pandemic; defended the thesis in an oral examination.
 
 
 
 **Summary:** 
+The COVID-19 pandemic exposed vulnerabilities in health systems across sub-Saharan Africa, particularly the difficulty of diagnosing cases and monitoring disease prevalence in rural and underserved areas. 
+
+This paper examines primary health care (PHC) and the growth of health-tech startups during the pandemic as potential means of strengthening local health systems in the post-pandemic era. After assessing the contributions and limitations of community-based PHC and health-tech enterprises, the paper proposes a “Health Tech PHC Model” centered on community health workers (CHWs) and local communities, with collaboration across the public, civil society, and private sectors. The model emphasizes community participation, sustainability through the use of local resources and enterprises, and inclusion through multilateral collaboration. Its proposed components include assessing local needs, enabling companies to test technologies with community involvement, positioning CHWs as intermediaries between communities and businesses, and establishing organizational arrangements that account for political instability. 
+
+The model nevertheless faces several constraints, including the limited availability of areas with sufficiently developed PHC systems, uncertainty about recruiting CHWs, the risk of adding to their workloads, and possible misalignment between companies’ expectations and community needs. Taking these limitations into account, the paper argues that a multilateral approach could complement conventional PHC and support more sustainable responses to local health needs.
 
 
 
@@ -31,7 +37,7 @@ Proposed a multilateral primary healthcare system integrating community health w
 
 **Presentation Slides (Japanese):** [``]()
 
-**Original Paper (Japanese):** [`元兵士が再び脅威にならないためには`](https://github.com/miriimuto/Social_Science_Research_Japanese/blob/main/%E3%83%86%E3%82%AF%E3%83%8E%E3%83%AD%E3%82%B8%E3%83%BC%E3%81%A8%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%83%86%E3%82%A3%E3%82%92%E6%B4%BB%E7%94%A8%E3%81%97%E3%81%9F%E3%82%A2%E3%83%95%E3%83%AA%E3%82%AB%E3%81%AE%E4%B8%BB%E4%BD%93%E7%9A%84%E3%83%BB%E6%8C%81%E7%B6%9A%E7%9A%84%E3%83%BB%E5%8C%85%E6%91%82%E7%9A%84%E3%81%AA%E3%83%97%E3%83%A9%E3%82%A4%E3%83%9E%E3%83%AA%E3%83%BC%E3%83%98%E3%83%AB%E3%82%B9%E3%82%B1%E3%82%A2%E3%81%AE%E5%AE%9F%E7%8F%BE.pdf)
+**Original Paper (Japanese):** [`元兵士が再び脅威にならないためには`]()
 
 **Description:** 
 • Led a team of 20 students from top universities in Japan in researching and co-authoring the paper.
