@@ -10,14 +10,13 @@ In this section I will list executive summary of eacj research papers I have wor
 
 
 **Description:** Bachelor/undergraduate thesis at School of Political Science & Economics, Meiji University.
-• Reviewed academic literature and public health reports including over 20 books and 30 journals on primary health care, rural
-health system vulnerabilities, and health innovations in sub-Saharan Africa.
-• Proposed a multilateral primary healthcare system integrating community health workers, government agencies, and health
-technology startups, drawing on lessons from the COVID-19 pandemic; defended the thesis in an oral examination.
+Reviewed academic literature and public health reports including over 20 books and 30 journals on primary health care, rural health system vulnerabilities, and health innovations in sub-Saharan Africa.
+Proposed a multilateral primary healthcare system integrating community health workers, government agencies, and health technology startups, drawing on lessons from the COVID-19 pandemic; defended the thesis in an oral examination.
 
-Group Research at Ten-University Joint Seminar April 2020 - August 2020
+
 
 **Summary:** 
+
 
 
 
@@ -35,6 +34,7 @@ Group Research at Ten-University Joint Seminar April 2020 - August 2020
 recommended expanding vocational training, access to basic education, and employment support.
 • Received the Best Paper Award selected by a panel of 42 professors from 10 universities after presentation and oral
 examination.
+Group Research at Ten-University Joint Seminar April 2020 - August 2020
 
 **Summary:** 
 
