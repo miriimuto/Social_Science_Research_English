@@ -32,20 +32,23 @@ The model nevertheless faces several constraints, including the limited availabi
 
 
 
-### “Post-Conflict Reintegration and Peacebuilding: The Challenges Facing Former Combatants in Africa and Middle-East”
+### “Post-Conflict Reintegration and Peacebuilding: The Challenges Facing Former Combatants in Africa and Middle-East”（April 2020 - August 2020）
+
 **Presentation Slides (English):** [``]()
 
 **Presentation Slides (Japanese):** [``]()
 
-**Original Paper (Japanese):** [`元兵士が再び脅威にならないためには`]()
+**Original Paper (Japanese):** [`元兵士が再び脅威にならないためには`](https://judaiofficialweb.wixsite.com/my-site/過去論文)（48th Class: Peace-building Section)
+
+**Author:** Mirii (Muto) Harayama, et al.
 
 **Description:** 
-• Led a team of 20 students from top universities in Japan in researching and co-authoring the paper.
-• Identified gaps in reintegration programs for former combatants run by international and government agencies, and
-recommended expanding vocational training, access to basic education, and employment support.
-• Received the Best Paper Award selected by a panel of 42 professors from 10 universities after presentation and oral
-examination.
-Group Research at Ten-University Joint Seminar April 2020 - August 2020
+Bachelor-level Group Research at Ten-University Joint Seminar.
+
+Led a team of 20 students from top universities in Japan in researching and co-authoring the paper.Identified gaps in reintegration programs for former combatants run by international and government agencies, and recommended expanding vocational training, access to basic education, and employment support.
+
+Received the Best Paper Award selected by a panel of 42 professors from 10 universities after presentation and oral examination.
+
 
 **Summary:** 
 Following the end of armed conflict, "disarmament, demobilization, and reintegration(DDR)" is often carried out as part of the peacebuilding process. However, some former combatants who have been disarmed and demobilized may rearm or engage in criminal activities, such as arms and drug trafficking. These activities can increase the risk of conflict recurrence and allow crime to spill across national borders. This paper argues that former combatants may be drawn to rearmament and criminal activity when the perceived benefits of these options exceed those of lawful employment. This imbalance may result from low employment rates, a mismatch between vocational training and local labor market needs, and a shortage of available jobs. It is therefore essential to address these factors and enable former combatants to achieve lawful economic self-reliance, thereby reducing the likelihood that they will become a source of insecurity.
@@ -53,23 +56,3 @@ Following the end of armed conflict, "disarmament, demobilization, and reintegra
 To this end, this paper proposes a five-stage approach based on multilateral coordination. Stages 1 through 3 comprise preparatory activities conducted before vocational training begins. Actors such as international organizations, national governments, and NGOs coordinate project planning, assess local needs, and evaluate the circumstances of former combatants in order to provide training suited to individual needs. In Stage 4, NGOs and private-sector companies deliver vocational training. Because the content and duration of training vary by occupation and participants’ skill levels, programs should be designed and implemented flexibly. Finally, in Stage 5, the national government provides post-employment support to promote the long-term retention of employment.
 
 This paper argues that the proposed approach can contribute to stable peace by advancing former combatants’ lawful economic self-reliance and reducing the factors that may lead them to pose a security threat.
-
-
-Mirii (Muto) Harayama, Mio Tanaka, Yuria Bausch, Ryota Yamada, Takashi Saionji, Misaki Otsuka, Yuuki Uchida, Anna Yajima, Haruka Wada, Rikako Yanagihara, Risa Nakaya, An Tegon, Aoi Nushi, Kaduki Shirai, Karen Jyomori, Hinato Hikita, Mei Hokujyou.
-
-https://judaiofficialweb.wixsite.com/my-site/過去論文
-
-
-**Goal:** To determine what factors contribute the most to the financial resilience of lower-income individuals in Kenya by logistic regression analysis.
-
-
-
-The dependent variable was defined as the ability to cover living expenses for at least two months after losing the main source of income. 
-
-After cleaning the data and engineering variables, I conducted exploratory data analysis (EDA) and fitted a logistic regression model. Then, assessed the final model using regression coefficients and 90% confidence intervals, discussing why identified variables were selected. 
-
-**Skills:** dataset construction, data cleaning & preprocessing, feature engineering, exploratory data analysis (EDA), hypothesis testing, data visualization, logistic regression.
-
-**Technology:** Python, Pandas, Numpy, Seaborn, Matplotlib, Statsmodels, Sklearn.
-
-**Results:** In the final model, remittances（sending money to family or friends), borrowing (borrowing money from family or friends), natural disaster experience, and internet use were associated with resilience.
