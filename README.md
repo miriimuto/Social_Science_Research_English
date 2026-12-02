@@ -3,15 +3,45 @@
 ## Reseach Papers
 In this section I will list executive summary of eacj research papers I have worked on.
 
-### “Strengthening Primary Healthcare in Sub-Saharan Africa through Technology and Community Empowerment”
+### “Strengthening Primary Healthcare in Sub-Saharan Africa through Technology and Community Empowerment”(April 2022 - February 2023)
 **Presentation Slides (English):** [``]()
 **Original Paper (Japanese):** [`テクノロジーとコミュニティを活用した アフリカの主体的・包摂的・持続的な プライマリーヘルスケアの実現.pdf`](https://github.com/miriimuto/Social_Science_Research/blob/main/%E3%83%86%E3%82%AF%E3%83%8E%E3%83%AD%E3%82%B8%E3%83%BC%E3%81%A8%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%83%86%E3%82%A3%E3%82%92%E6%B4%BB%E7%94%A8%E3%81%97%E3%81%9F%20%E3%82%A2%E3%83%95%E3%83%AA%E3%82%AB%E3%81%AE%E4%B8%BB%E4%BD%93%E7%9A%84%E3%83%BB%E5%8C%85%E6%91%82%E7%9A%84%E3%83%BB%E6%8C%81%E7%B6%9A%E7%9A%84%E3%81%AA%20%E3%83%97%E3%83%A9%E3%82%A4%E3%83%9E%E3%83%AA%E3%83%BC%E3%83%98%E3%83%AB%E3%82%B9%E3%82%B1%E3%82%A2%E3%81%AE%E5%AE%9F%E7%8F%BE.pdf)
 **Presentation Slides (Japanese):** [``]()
 
 
 **Description:** Bachelor/undergraduate thesis at School of Political Science & Economics, Meiji University.
+• Reviewed academic literature and public health reports including over 20 books and 30 journals on primary health care, rural
+health system vulnerabilities, and health innovations in sub-Saharan Africa.
+• Proposed a multilateral primary healthcare system integrating community health workers, government agencies, and health
+technology startups, drawing on lessons from the COVID-19 pandemic; defended the thesis in an oral examination.
+
+Group Research at Ten-University Joint Seminar April 2020 - August 2020
 
 **Summary:** 
+
+
+
+
+
+### “Post-Conflict Reintegration and Peacebuilding: The Challenges Facing Former Combatants in Africa and Middle-East”
+**Presentation Slides (English):** [``]()
+**Original Paper (Japanese):** [`テクノロジーとコミュニティを活用した アフリカの主体的・包摂的・持続的な プライマリーヘルスケアの実現.pdf`](https://github.com/miriimuto/Social_Science_Research/blob/main/%E3%83%86%E3%82%AF%E3%83%8E%E3%83%AD%E3%82%B8%E3%83%BC%E3%81%A8%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%83%86%E3%82%A3%E3%82%92%E6%B4%BB%E7%94%A8%E3%81%97%E3%81%9F%20%E3%82%A2%E3%83%95%E3%83%AA%E3%82%AB%E3%81%AE%E4%B8%BB%E4%BD%93%E7%9A%84%E3%83%BB%E5%8C%85%E6%91%82%E7%9A%84%E3%83%BB%E6%8C%81%E7%B6%9A%E7%9A%84%E3%81%AA%20%E3%83%97%E3%83%A9%E3%82%A4%E3%83%9E%E3%83%AA%E3%83%BC%E3%83%98%E3%83%AB%E3%82%B9%E3%82%B1%E3%82%A2%E3%81%AE%E5%AE%9F%E7%8F%BE.pdf)
+**Presentation Slides (Japanese):** [``]()
+
+
+**Description:** Bachelor/undergraduate thesis at School of Political Science & Economics, Meiji University.
+• Led a team of 20 students from top universities in Japan in researching and co-authoring the paper.
+• Identified gaps in reintegration programs for former combatants run by international and government agencies, and
+recommended expanding vocational training, access to basic education, and employment support.
+• Received the Best Paper Award selected by a panel of 42 professors from 10 universities after presentation and oral
+examination.
+
+**Summary:** 
+
+
+
+
+
 
 **Goal:** To determine what factors contribute the most to the financial resilience of lower-income individuals in Kenya by logistic regression analysis.
 
